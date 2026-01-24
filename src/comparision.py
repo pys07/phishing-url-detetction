@@ -40,12 +40,13 @@ def evaluate_predictions(original_csv, predictions_csv, url_col='url', label_col
     
     return df_merged
 
+
 # ----------------------------
 # Example usage
 # ----------------------------
 if __name__ == "__main__":
-    original_csv_path = "Z:\\phishing-url-detetction\\data\\raw\\new_urls.csv"
-    predictions_csv_path = "Z:\\phishing-url-detetction\\data\\processed\\new_urls_predictions.csv"
+    original_csv_path = "Z:\\phishing-url-detection\\data\\processed\\malicious_benign_labeled.csv"
+    predictions_csv_path = "Z:\\phishing-url-detection\\data\\processed\\malicious_benign_predictions.csv"
     
     result_df = evaluate_predictions(original_csv_path, predictions_csv_path)
     

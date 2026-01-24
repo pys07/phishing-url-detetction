@@ -2,7 +2,7 @@ import re
 import pandas as pd
 
 # Load dataset with existing features
-file_path = "Z:\\phishing-url-detetction\\data\\processed\\new_url_labeled.csv"  # last saved file
+file_path = "Z:\\phishing-url-detection\\data\\processed\\malicious_benign_labeled.csv"  # last saved file
 df = pd.read_csv(file_path)
 
 # Step 2: Define NSFW words
@@ -16,5 +16,5 @@ df['nsfw_flag'] = df['url'].apply(lambda x: int(bool(re.search(pattern, x))))
 # Preview
 print(df.head())
 
-df.to_csv("Z:\\phishing-url-detetction\\data\\processed\\new_url_labeled.csv", index=False)
+df.to_csv("Z:\\phishing-url-detection\\data\\processed\\malicious_benign_labeled.csv", index=False)
 print("\nDataset with nsfw_flag saved successfully.")

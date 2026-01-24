@@ -1,7 +1,7 @@
 import pandas as pd
 
 # Load deduplicated dataset
-file_path = "Z:\\phishing-url-detetction\\data\\raw\\new_urls.csv"
+file_path = "Z:\\phishing-url-detection\\data\\processed\\malicious_benign_labeled.csv"
 df = pd.read_csv(file_path)
 
 # Create url_length feature
@@ -12,7 +12,7 @@ print(df.head())
 
 # Save updated dataset
 df.to_csv(
-    "Z:\\phishing-url-detetction\\data\\processed\\new_url_labeled.csv",
+    "Z:\\phishing-url-detection\\data\\processed\\malicious_benign_labeled.csv",
     index=False
 )
 

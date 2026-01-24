@@ -1,7 +1,7 @@
 import pandas as pd
 
 # Load dataset with existing features
-file_path = "Z:\\phishing-url-detetction\\data\\processed\\new_url_labeled.csv"  # last saved file
+file_path = "Z:\\phishing-url-detection\\data\\processed\\malicious_benign_labeled.csv"  # last saved file
 df = pd.read_csv(file_path)
 
 # Add numeric character count feature
@@ -13,7 +13,7 @@ print(df.head())
 
 # Save updated dataset
 df.to_csv(
-    "Z:\\phishing-url-detetction\\data\\processed\\new_url_labeled.csv",
+    "Z:\\phishing-url-detection\\data\\processed\\malicious_benign_labeled.csv",
     index=False
 )
 
