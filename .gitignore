@@ -9,3 +9,10 @@ data/processed/
 
 # VSCode / IDE
 .vscode/
+
+# Secrets
+.env
+.env.*
+!.env.example
+secrets/
+*.key

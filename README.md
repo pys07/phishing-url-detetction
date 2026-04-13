@@ -82,6 +82,36 @@ python pred_pipeline.py
   * `phishing_prob` (probability of being phishing)
   * `predicted_label` (0 = legitimate, 1 = phishing)
 
+Optional VirusTotal typosquatting enrichment:
+
+```bash
+set ENABLE_VT_TYPOSQUAT=1
+set VIRUSTOTAL_API_KEY=your_api_key_here
+python pred_pipeline.py
+```
+
+When enabled, output also includes:
+
+* `vt_typosquat_flag`
+* `vt_typosquat_reason`
+* `vt_reputation`
+* `vt_malicious_votes`
+
+Permanent setup on Windows (PowerShell, one time):
+
+```powershell
+[Environment]::SetEnvironmentVariable("ENABLE_VT_TYPOSQUAT", "1", "User")
+[Environment]::SetEnvironmentVariable("VIRUSTOTAL_API_KEY", "your_api_key_here", "User")
+```
+
+Then reopen terminal or VS Code so new shells can read the variables.
+
+Secrets safety:
+
+* Keep real keys only in environment variables or local `.env` (never commit `.env`)
+* Use `.env.example` as a committed template
+* Rotate key immediately if it is ever shared in logs/chat/screenshots
+
 ---
 
 #### Compare Predictions

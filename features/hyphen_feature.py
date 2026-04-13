@@ -1,7 +1,7 @@
 import pandas as pd
 
 # Load dataset with existing features
-file_path = "Z:\\phishing-url-detection\\data\\processed\\malicious_benign_labeled.csv"  # last saved file
+file_path = "Z:\\phishing-url-detection\\data\\processed\\test_data_deduped.csv"  # last saved file
 df = pd.read_csv(file_path)
 
 # Count hyphens in each URL
@@ -12,7 +12,7 @@ print(df.head())
 
 # Save updated dataset
 df.to_csv(
-    "Z:\\phishing-url-detection\\data\\processed\\malicious_benign_labeled.csv",
+    "Z:\\phishing-url-detection\\data\\processed\\test_data_deduped.csv",
     index=False
 )
 

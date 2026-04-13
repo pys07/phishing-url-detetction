@@ -1,7 +1,7 @@
 import pandas as pd
 import tldextract
 
-file_path = "Z:\\phishing-url-detection\\data\\processed\\malicious_benign_labeled.csv"
+file_path = "Z:\\phishing-url-detection\\data\\processed\\test_data_deduped.csv"
 df = pd.read_csv(file_path)
 
 # Define common TLDs (suffixes, not dotted)
@@ -20,7 +20,7 @@ df["is_unusual_tld"] = (~df["tld"].isin(common_tlds)).astype(int)
 print(df[["url", "tld", "is_unusual_tld"]].head())
 
 df.to_csv(
-    "Z:\\phishing-url-detection\\data\\processed\\malicious_benign_labeled.csv",
+    "Z:\\phishing-url-detection\\data\\processed\\test_data_deduped.csv",
     index=False
 )
 
