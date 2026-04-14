@@ -97,21 +97,6 @@ When enabled, output also includes:
 * `vt_reputation`
 * `vt_malicious_votes`
 
-Permanent setup on Windows (PowerShell, one time):
-
-```powershell
-[Environment]::SetEnvironmentVariable("ENABLE_VT_TYPOSQUAT", "1", "User")
-[Environment]::SetEnvironmentVariable("VIRUSTOTAL_API_KEY", "your_api_key_here", "User")
-```
-
-Then reopen terminal or VS Code so new shells can read the variables.
-
-Secrets safety:
-
-* Keep real keys only in environment variables or local `.env` (never commit `.env`)
-* Use `.env.example` as a committed template
-* Rotate key immediately if it is ever shared in logs/chat/screenshots
-
 ---
 
 #### Compare Predictions
@@ -183,7 +168,6 @@ phishing-url-detection/
 ### **Future Improvements**
 
 * Include domain reputation data from external APIs
-* Detect obfuscated URLs and misspellings more effectively
 * Integrate with real-time URL monitoring systems
 
 ---
